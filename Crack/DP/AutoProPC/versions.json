@@ -1,5 +1,10 @@
 [
   {
+    "version_name": "1.0.4",
+    "version_code": 6,
+    "changelog": "- Cập nhật phiên bản game lên v2.5.0 (0.1.2)\r\n- Sửa lỗi không kết nối được proxy"
+  },
+  {
     "version_name": "1.0.3",
     "version_code": 5,
     "changelog": "- Cập nhật phiên bản game lên v2.5.0"
