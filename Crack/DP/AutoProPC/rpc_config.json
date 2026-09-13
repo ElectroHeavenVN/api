@@ -1,6 +1,6 @@
 {
   "app_id": 1474036629202272326,
-  "details": "AutoPro v{0}",
+  "details": "AutoPro v1.0.4",
   "details_url": "https://dungpham.com.vn/tools/101",
   "state": "Cracked by ElectroHeavenVN",
   "state_url": "https://t.me/electroheavenvn",
@@ -8,7 +8,7 @@
   "status_display": 2,
   "assets": {
     "large_image_key": "icon_autopro",
-    "large_image_text": "AutoPro v{0}"
+    "large_image_text": "AutoPro v1.0.4"
   },
   "buttons": [
     {
