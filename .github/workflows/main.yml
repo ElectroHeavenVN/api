@@ -1,4 +1,4 @@
-name: Deploy config to GitHub Pages
+name: Deploy to GitHub Pages
 on: 
   workflow_dispatch:
   push:
@@ -13,21 +13,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy-cfg:
-    name: Deploy config to GH Pages
+  deploy:
+    name: Deploy to GH Pages
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
